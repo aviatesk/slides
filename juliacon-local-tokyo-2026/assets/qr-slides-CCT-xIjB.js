@@ -1,0 +1,1 @@
+var e=`/aviatesk-slides/juliacon-local-tokyo-2026/images/qr-slides.svg`;export{e as t};
