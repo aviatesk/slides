@@ -1,4 +1,4 @@
-import{A as e,L as t,T as n,X as r,_ as i,_t as a,b as o,g as s,ht as c,x as l}from"./modules/shiki-B6CMAte1.js";import{n as u,t as d}from"./slidev/context-DX28fKGB.js";import{t as f}from"./slidev/default-CvngYHUG.js";import{t as p}from"./slidev/CodeBlockWrapper-VhQDkCDi.js";var m={class:`console-sm`},h={__name:`slides.md__slidev_11`,setup(h){let{$slidev:g,$nav:_,$clicksContext:v,$clicks:y,$page:b,$renderContext:x,$frontmatter:S}=u();return v.setup(),(u,h)=>{let g=p;return t(),i(f,a(n(c(d)(c(S),10))),{default:r(()=>[h[1]||=s(`h1`,null,[o(`The same analysis for agents: `),s(`code`,null,`jetls check`)],-1),s(`div`,m,[l(g,e({lines:!1},{title:``,ranges:[`3-8,10-15,17-19`]}),{default:r(()=>[...h[0]||=[s(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[s(`code`,{class:`language-text`},[s(`span`,{class:`line`},[s(`span`,null,`$ jetls check snippets/shapes.jl`)]),o(`
+import{A as e,L as t,T as n,X as r,_ as i,_t as a,b as o,g as s,ht as c,x as l}from"./modules/shiki-B6CMAte1.js";import{n as u,t as d}from"./slidev/context-DX28fKGB.js";import{t as f}from"./slidev/default-CvngYHUG.js";import{t as p}from"./slidev/CodeBlockWrapper-BGThyvJH.js";var m={class:`console-sm`},h={__name:`slides.md__slidev_11`,setup(h){let{$slidev:g,$nav:_,$clicksContext:v,$clicks:y,$page:b,$renderContext:x,$frontmatter:S}=u();return v.setup(),(u,h)=>{let g=p;return t(),i(f,a(n(c(d)(c(S),10))),{default:r(()=>[h[1]||=s(`h1`,null,[o(`The same analysis for agents: `),s(`code`,null,`jetls check`)],-1),s(`div`,m,[l(g,e({lines:!1},{title:``,ranges:[`3-8,10-15,17-19`]}),{default:r(()=>[...h[0]||=[s(`pre`,{class:`shiki shiki-themes vitesse-dark vitesse-light slidev-code`,style:{"--shiki-dark":`#dbd7caee`,"--shiki-light":`#393a34`,"--shiki-dark-bg":`#121212`,"--shiki-light-bg":`#ffffff`}},[s(`code`,{class:`language-text`},[s(`span`,{class:`line`},[s(`span`,null,`$ jetls check snippets/shapes.jl`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`⋮`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`# @ snippets/shapes.jl:29,5`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`function counter()`)]),o(`
@@ -7,7 +7,7 @@ import{A as e,L as t,T as n,X as r,_ as i,_t as a,b as o,g as s,ht as c,x as l}f
 `),s(`span`,{class:`line`},[s(`span`,null,`    next!() = (n += 1)`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`    return next!`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`⋮`)]),o(`
-`),s(`span`,{class:`line`},[s(`span`,null,`# @ snippets/shapes.jl:54,1`)]),o(`
+`),s(`span`,{class:`line`},[s(`span`,null,`# @ snippets/shapes.jl:59,1`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`        s isa Square && (sq = s; break)`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`    end`)]),o(`
 `),s(`span`,{class:`line`},[s(`span`,null,`    return area(sq)`)]),o(`
