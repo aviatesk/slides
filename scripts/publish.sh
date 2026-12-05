@@ -34,6 +34,6 @@ awk -v name="$name" '
 (cd "$tmp" && npm ci --no-audit --no-fund --loglevel=error)
 rm -rf "${out:?}"
 (cd "$tmp" && npx slidev build --without-notes --router-mode hash \
-  --base "/aviatesk-slides/$name/" --download --out "$out" "$@")
+  --base "/slides/$name/" --download --out "$out" "$@")
 rm -f "$out/_redirects" # for Netlify
 echo "built $out"
