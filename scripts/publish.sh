@@ -1,7 +1,10 @@
 #!/bin/sh
 # Build a Slidev deck into <name>/ of this repository, for GitHub Pages:
 #
-#   scripts/publish.sh <deck folder> <name> [more `slidev build` options]
+#   scripts/publish.sh <deck folder> [more `slidev build` options]
+#
+# <name> is the name of the deck folder (src/<name>/), and the deck is
+# published at https://aviatesk.github.io/slides/<name>/.
 #
 # The deck is copied to a temporary folder (its node_modules and dist left
 # out) and built there after `npm ci`, so the deck's own folder is not
@@ -12,10 +15,11 @@
 #
 # OUT_ROOT puts <name>/ somewhere else than this repository.
 set -eu
-[ $# -ge 2 ] || { echo "usage: $0 <deck folder> <name> [slidev build options]" >&2; exit 2; }
-deck=$1 name=$2
-shift 2
-case $name in *[!a-z0-9-]*|'') echo "name: use a-z, 0-9 and -" >&2; exit 2;; esac
+[ $# -ge 1 ] || { echo "usage: $0 <deck folder> [slidev build options]" >&2; exit 2; }
+deck=$(cd "$1" && pwd)
+name=$(basename "$deck")
+shift
+case $name in *[!a-z0-9-]*|'') echo "$name: name the deck folder with a-z, 0-9 and -" >&2; exit 2;; esac
 [ "$(head -1 "$deck/slides.md")" = --- ] || { echo "$deck/slides.md has no headmatter" >&2; exit 2; }
 
 repo=$(cd "$(dirname "$0")/.." && pwd)

@@ -1,0 +1,20 @@
+#!/bin/sh
+# Playwright's chrome-headless-shell with --single-process, for `slidev export`
+# in Claude's sandbox: there, the sandbox refuses the mach service that
+# Chromium registers for its child processes (MachPortRendezvousServer), so a
+# multi-process Chromium dies at start. slidev export takes no Chromium flags,
+# only a browser to run:
+#
+#   npx slidev export --executable-path ~/aviatesk-slides/scripts/chrome-headless-shell ...
+#
+# It serves every deck in src/, and scripts/publish.sh too (pass it after the
+# deck folder).
+#
+# Chromium on macOS puts its temporary files, such as the PDF that page.pdf
+# reads back, in MAC_CHROMIUM_TMPDIR, else in NSTemporaryDirectory() (under
+# /var/folders), which the sandbox does not let it write: point it at $TMPDIR.
+#
+# Revision 1234 is the one playwright-chromium 1.62.1 (the decks' package.json)
+# uses: a deck on another version needs the revision changed here.
+export MAC_CHROMIUM_TMPDIR="${MAC_CHROMIUM_TMPDIR:-${TMPDIR:-/tmp}}"
+exec "$HOME/Library/Caches/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-mac-arm64/chrome-headless-shell" --single-process "$@"
